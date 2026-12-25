@@ -15,7 +15,7 @@ Bogotá, Colombia · Disponible para empleo · Español nativo, inglés B2 · al
 
 ## Proyectos
 
-### CRM multi-tenant
+### [CRM multi-tenant](https://github.com/AlvaroAlfonso/tenant_practicas)
 Varias empresas usan el mismo sistema y cada una ve solo sus datos.
 
 <img src="assets/crm-multi-tenant.svg" width="100%" alt="Arquitectura del CRM: las empresas A, B y C usan la misma API y cada una accede solo a sus propios datos.">
@@ -24,13 +24,21 @@ Varias empresas usan el mismo sistema y cada una ve solo sus datos.
 - Autenticación con JWT y consultas de negocio filtradas por empresa.
 - **Mi parte:** base de datos, backend y frontend, durante mis prácticas en Active Process.
 - **Stack:** Angular, TypeScript, Fastify, PostgreSQL, Tailwind CSS.
-- Código privado. Puedo mostrarlo en una entrevista.
+- Las pruebas automáticas comprueban que una empresa no pueda leer ni modificar datos de otra.
+- [Ver la demo](https://tenantpracticas.netlify.app/login), sin contraseña y con datos ficticios.
 
 ### [Legal Colombia Turismo](https://github.com/AlvaroAlfonso/LegalColombiaTurismoFrontend)
 Plataforma para conectar turistas con prestadores de servicios turísticos en Colombia.
 - Rutas protegidas por rol, sesión con token y formularios validados con esquemas.
 - **Mi parte:** estructura inicial y desarrollo del frontend, en equipo.
 - **Stack:** React, Vite, React Hook Form, Zod, Axios.
+
+### [MindBridge](https://github.com/AlvaroAlfonso/Proyect-mindBridge_native)
+Sitio de bienestar emocional con un asistente de IA que orienta a partir de preguntas breves.
+- La clave de la IA queda en el servidor. Ante señales de riesgo, el chat se detiene y muestra líneas de ayuda.
+- **Mi parte:** interfaz, conversación e integración con la IA.
+- **Stack:** JavaScript, funciones de Netlify, API de Gemini.
+- [Ver la demo](https://proyect-mindbringe.netlify.app/)
 
 ### [App Asoreamb](https://asoreambapp.flutterflow.app/)
 Aplicación móvil para una empresa de reciclaje, con autenticación, base de datos y mapa de rutas.
